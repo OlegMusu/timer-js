@@ -1,0 +1,13 @@
+#box {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: lightblue;
+}
+
+#boxAnimatiom {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-color: coral;
+}
