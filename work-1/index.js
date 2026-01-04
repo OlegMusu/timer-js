@@ -20,7 +20,7 @@ function handleStartTimer() {
             message.textContent = "Час вийшов";
             clearInterval(timerId)
         };
-        }, 6000);         
+        }, 60);         
 };
 
 btnStart.addEventListener("click", handleStartTimer);
